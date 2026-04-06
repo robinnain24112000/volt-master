@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="title" content="Volt Masters GTA | 24/7 Licensed Electricians in the Greater Toronto Area">
+  <meta name="description" content="Volt Masters GTA provides 24/7 licensed and insured electrical services across the Greater Toronto Area. Call now for fast, professional electrical repairs, installations, and upgrades.">
+  <title>Volt Masters GTA | 24/7 Electricians in Toronto & GTA</title>
+  
+  <!-- Google Font -->
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap)" rel="stylesheet">
+  <style>
+    /* Reset & Basics */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: #0D1B2A;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    img { max-width: 100%; height: auto; }
+    /* Color Scheme */
+    :root {
+      --primary: #0066CC;
+      --accent: #FFD700;
+      --dark: #0D1B2A;
+      --light: #f4f7fc;
+    }
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .logo {
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: var(--primary);
+    }
+    nav a {
+      margin-left: 1.5rem;
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: var(--primary);
+    }
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #004C99, #001F3F);
+      color: white;
+      text-align: center;
+      padding: 6rem 2rem;
+      background-image: url(''); /* optional placeholder pattern */
+      background-size: cover;
+      background-position: center;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+    }
+    .hero p {
+      margin: 1rem 0 2rem;
+      font-size: 1.2rem;
+    }
+    .hero .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .btn {
+      background: var(--primary);
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+    .btn:hover {
+      background: var(--accent);
+      color: var(--dark);
+      transform: translateY(-3px);
+    }
+    .btn-secondary {
+      background: var(--accent);
+      color: var(--dark);
+    }
+    /* Services */
+    .services {
+      background: var(--light);
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .services h2 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+    }
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+    }
+    .service-card {
+      background: white;
+      border-radius: 8px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      transition: transform 0.3s;
+    }
+    .service-card:hover { transform: translateY(-5px); }
+    .service-card i {
+      font-size: 2rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+    /* Why Choose Us */
+    .why {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .why-badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .badge {
+      flex: 1 1 200px;
+      background: var(--light);
+      padding: 1rem;
+      border-radius: 8px;
+    }
+    .badge i {
+      display: block;
+      font-size: 1.8rem;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+    /* Service Areas */
+    .areas {
+      background: var(--primary);
+      color: white;
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+    .areas h2 {
+      margin-bottom: 1.5rem;
+    }
+    .areas-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+    .areas-list span {
+      background: var(--accent);
+      color: var(--dark);
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      font-weight: 600;
+    }
+    /* Testimonials */
+    .testimonials {
+      padding: 4rem 2rem;
+      text-align: center;
+      background: var(--light);
+    }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .testimonial {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+    .stars {
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+    /* Contact Form */
+    .contact {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+      display: grid;
+      gap: 1rem;
+    }
+    input, select, textarea {
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-family: inherit;
+      font-size: 1rem;
+    }
+    textarea { resize: vertical; min-height: 100px; }
+    form button {
+      background: var(--primary);
+      color: white;
+      padding: 1rem;
+      border: none;
+      border-radius: 5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    form button:hover {
+      background: var(--accent);
+      color: var(--dark);
+    }
+    /* Footer */
+    footer {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .socials i {
+      margin: 0 0.5rem;
+      color: var(--accent);
+      font-size: 1.5rem;
+    }
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2rem; }
+      nav a { margin-left: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Volt Masters GTA</div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#why">About</a>
+      <a href="#areas">Areas</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <!-- Hero -->
+  <section class="hero">
+    <h1>24/7 Emergency Electrical Services in the Greater Toronto Area</h1>
+    <p>Licensed & Insured Electricians | Fast Response | Trusted GTA Experts</p>
+    <div class="buttons">
+      <a href="tel:416XXXXXXX"><button class="btn">Call Now (416-XXX-XXXX)</button></a>
+      <a href="#contact"><button class="btn btn-secondary">Get Free Quote</button></a>
+    </div>
+  </section>
+  <!-- Services -->
+  <section id="services" class="services">
+    <h2>Our Electrical Services</h2>
+    <div class="service-grid">
+      <div class="service-card"><i>??</i><h3>Residential Electrical</h3><p>Safe wiring, repairs & installs for your home.</p></div>
+      <div class="service-card"><i>??</i><h3>Commercial Electrical</h3><p>Reliable power solutions for businesses.</p></div>
+      <div class="service-card"><i>?</i><h3>Panel Upgrades</h3><p>Upgrade outdated panels for modern safety.</p></div>
+      <div class="service-card"><i>??</i><h3>EV Charger Installation</h3><p>Efficient charging station setups at home.</p></div>
+      <div class="service-card"><i>??</i><h3>Lighting Installation</h3><p>Custom lighting to enhance any space.</p></div>
+      <div class="service-card"><i>???</i><h3>Emergency Repairs</h3><p>24/7 rapid electrical troubleshooting.</p></div>
+      <div class="service-card"><i>??</i><h3>Wiring & Rewiring</h3><p>Safe, code-compliant wiring services.</p></div>
+      <div class="service-card"><i>??</i><h3>Smart Home Setup</h3><p>Integrate your home with smart systems.</p></div>
+    </div>
+  </section>
+  <!-- Why Choose Us -->
+  <section id="why" class="why">
+    <h2>Why Choose Volt Masters GTA?</h2>
+    <p>At Volt Masters GTA, we’re dedicated to providing professional electrical services with integrity and precision. Our fully licensed team serves the entire GTA with fast response times, free estimates, and guaranteed satisfaction.</p>
+    <div class="why-badges">
+      <div class="badge"><i>??</i><h4>Licensed & Insured</h4></div>
+      <div class="badge"><i>?</i><h4>24/7 Emergency Service</h4></div>
+      <div class="badge"><i>??</i><h4>Free Estimates</h4></div>
+      <div class="badge"><i>?</i><h4>Satisfaction Guaranteed</h4></div>
+    </div>
+  </section>
+  <!-- Service Areas -->
+  <section id="areas" class="areas">
+    <h2>Serving the Entire Greater Toronto Area</h2>
+    <div class="areas-list">
+      <span>Toronto</span><span>Mississauga</span><span>Brampton</span><span>Vaughan</span><span>Markham</span>
+      <span>Richmond Hill</span><span>Oakville</span><span>Burlington</span><span>Scarborough</span><span>Etobicoke</span>
+      <span>North York</span><span>Ajax</span><span>Pickering</span><span>Oshawa</span>
+    </div>
+  </section>
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonials-grid">
+      <div class="testimonial">
+        <div class="stars">?????</div>
+        <p>"Quick response and professional service. Highly recommend!"</p>
+        <strong>John D., Mississauga</strong>
+      </div>
+      <div class="testimonial">
+        <div class="stars">?????</div>
+        <p>"They upgraded our panel the same day—excellent work!"</p>
+        <strong>Sarah L., Toronto</strong>
+      </div>
+      <div class="testimonial">
+        <div class="stars">?????</div>
+        <p>"Reliable, trustworthy electricians. Volt Masters are the best in the GTA."</p>
+        <strong>Mike R., Brampton</strong>
+      </div>
+    </div>
+  </section>
+  <!-- Contact Form -->
+  <section id="contact" class="contact">
+    <h2>Request a Free Quote</h2>
+    <form onsubmit="event.preventDefault(); alert('Thank you! We will contact you shortly.');">
+      <input type="text" placeholder="Full Name" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <input type="email" placeholder="Email Address" required>
+      <select required>
+        <option value="">Service Needed</option>
+        <option>Residential Electrical</option>
+        <option>Commercial Electrical</option>
+        <option>Panel Upgrade</option>
+        <option>Lighting Installation</option>
+        <option>EV Charger Installation</option>
+        <option>Emergency Repair</option>
+      </select>
+      <input type="date" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Submit Request</button>
+    </form>
+  </section>
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3>Volt Masters GTA</h3>
+        <p>Serving the Greater Toronto Area</p>
+        <p>?? 416-XXX-XXXX<br>?? info@voltmastersgta.ca</p>
+      </div>
+      <div>
+        <h4>Business Hours</h4>
+        <p>Mon–Sun: 24/7 Emergency Service</p>
+      </div>
+      <div class="socials">
+        <h4>Follow Us</h4>
+        <i>??</i><i>??</i><i>??</i><i>??</i>
+      </div>
+    </div>
+    <p>&copy; <span id="year"></span> Volt Masters GTA. All rights reserved.</p>
+  </footer>
+  <script>
+    // Dynamic year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <!-- Schema.org LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "[schema.org](https://schema.org)",
+    "@type": "LocalBusiness",
+    "name": "Volt Masters GTA",
+    "description": "24/7 licensed and insured electricians offering residential, commercial, and emergency electrical services across the Greater Toronto Area.",
+    "url": "[voltmastersgta.ca](https://voltmastersgta.ca)",
+    "telephone": "+1-416-XXX-XXXX",
+    "areaServed": "Greater Toronto Area",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Toronto",
+      "addressRegion": "ON",
+      "addressCountry": "CA"
+    },
+    "openingHours": "Mo-Su 00:00-23:59",
+    "sameAs": ["[facebook.com](https://facebook.com/)", "[instagram.com](https://instagram.com/)", "[twitter.com](https://twitter.com/)"]
+  }
+  </script>
+</body>
+</html>
